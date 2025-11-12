@@ -1,0 +1,10 @@
+jar,tps,l0_mb,f_mb_per_req,safety
+app001.jar,368,800,4.0,2.5
+app002.jar,27,,,
+app003.jar,100,600,3.0,
+app004.jar,146,600,3.0,
+app005.jar,10,,,
+app006.jar,10,,,
+app007.jar,68,,,
+app008.jar,10,,,
+app009.jar,31,,,
